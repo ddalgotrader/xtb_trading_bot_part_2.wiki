@@ -1,0 +1,1 @@
+xtb_tradin_bot
